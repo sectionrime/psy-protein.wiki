@@ -7,3 +7,6 @@ Based on [Complex Nanophotonics Research Group](http://sapienzalab.org/slack-for
 * [Evernote](https://evernote.com/intl/ru/) for notes
 * [Wunderlist](www.wunderlist.com) for tasks (it is Free and have a Russian translation)
 * [Telegram](https://telegram.org/) for chats and discussions
+* optionally [Slack](https://slack.com/) for chats
+* [Zapier](https://zapier.com) for tools synchronization and automation
+* [Grammarly](https://app.grammarly.com/) for context and correction suggestions about English grammar, spelling, vocabulary usage, and plagiarism.
