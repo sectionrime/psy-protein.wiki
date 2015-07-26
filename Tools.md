@@ -1,9 +1,9 @@
 # Tools for collaborative science
 
 Based on Complex Nanophotonics Research Group @ King's College London we are setting up next tools for collaborative work:
-* Dropbox for file sharing
-* Googledocs and Sharelatex for article writing
-* Papers for article management
-* Evernote for notes
-* Wonderlist for tasks
-* plus the usual various chats, Twitter and Skype for remote discussions
+* [Dropbox](http://dropbox.com/)for file sharing
+* Googledocs and [ShareLaTeX](https://ru.sharelatex.com)for article writing
+* [Mendeley](https://www.mendeley.com/)for article management
+* [Evernote](https://evernote.com/intl/ru/)for notes
+* [Wunderlist](www.wunderlist.com)for tasks (it is Free and have a Russian translation)
+* [Telegram](https://telegram.org/)for chats and discussions
